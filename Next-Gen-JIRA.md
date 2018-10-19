@@ -1,0 +1,1 @@
+JIRA has released their next gen version of their cloud offering, which utilities a new way of building the markup for their pages.  As a result, the class names that this extension uses to hook in and append data from github are no longer accessible, and a new way of attaching this important data is needed.
